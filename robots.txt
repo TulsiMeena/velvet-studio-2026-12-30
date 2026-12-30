@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tulsimeena.github.io/velvet-studio-2026-12-30/sitemap.xml

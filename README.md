@@ -1,2 +1,3 @@
-# velvet-studio-2026-12-30
-Premium fictional salon service menu and appointment enquiry planner by Amit Meena.
+# Velvet Studio — Salon Service Menu & Appointment Planner
+A fictional salon website demonstration developed by Amit Meena. Static HTML, CSS and JavaScript; no dependencies, network requests, personal data collection or real appointments. Treatments can be searched and filtered, selected/removed and copied into an estimated enquiry plan with an optional preferred date. Open index.html or serve the directory using a static web server. Illustrative prices and durations are not business offers.
+Original studio SVG illustration created for this project. TECHNICAL logo supplied by its owner, Aman Meena, for attribution only; not included in any downstream code license. User-provided Instagram: https://www.instagram.com/_Technical_01/. No third-party artwork or fonts. Source code shared publicly for this demonstration; no additional license grant implied.
